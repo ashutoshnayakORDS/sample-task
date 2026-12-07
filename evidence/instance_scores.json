@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "anchor_verification_date": "2026-12-07",
+  "score_formula": "clamp((baseline_cost - solution_cost) / (baseline_cost - reference_cost), 0, 1)",
+  "notes": [
+    "Baseline costs and LP bounds were recomputed for all 12 instances. Grading anchors match tests/references.json.",
+    "Measured solver results are the existing runs from evidence/scores.json; no new optimization benchmark was run.",
+    "Public instances have no recorded solver benchmark; an empty measured_solver_runs list does not mean a score of zero.",
+    "The reference is an optimistic LP lower bound, not an attainable route solution. reference_anchor_score is a scoring anchor.",
+    "These records are reviewer material and are not copied into the development image."
+  ],
+  "private_suite_rewards": [
+    0.669034141882321,
+    0.6688349479200659
+  ],
+  "instances": [
+    {
+      "name": "STAGE2_TEST_3",
+      "split": "public",
+      "instance_path": "environment/workspace/instances/STAGE2_TEST_3.json",
+      "K": 300,
+      "time_out_sec": 60,
+      "baseline_cost": 2011799.5999999999,
+      "reference_cost": 248429.9999999999,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "baseline_score": 0,
+      "reference_anchor_score": 1,
+      "solver_measurement_status": "not_measured",
+      "measured_solver_runs": []
+    },
+    {
+      "name": "STAGE2_TEST_4",
+      "split": "public",
+      "instance_path": "environment/workspace/instances/STAGE2_TEST_4.json",
+      "K": 500,
+      "time_out_sec": 60,
+      "baseline_cost": 3264644.5000000005,
+      "reference_cost": 373739.99999999977,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "baseline_score": 0,
+      "reference_anchor_score": 1,
+      "solver_measurement_status": "not_measured",
+      "measured_solver_runs": []
+    },
+    {
+      "name": "STAGE2_TEST_5",
+      "split": "public",
+      "instance_path": "environment/workspace/instances/STAGE2_TEST_5.json",
+      "K": 500,
+      "time_out_sec": 120,
+      "baseline_cost": 3863987.7,
+      "reference_cost": 413339.99999999965,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "baseline_score": 0,
+      "reference_anchor_score": 1,
+      "solver_measurement_status": "not_measured",
+      "measured_solver_runs": []
+    },
+    {
+      "name": "STAGE3_NEW_3",
+      "split": "public",
+      "instance_path": "environment/workspace/instances/STAGE3_NEW_3.json",
+      "K": 2000,
+      "time_out_sec": 300,
+      "baseline_cost": 13113612.2,
+      "reference_cost": 1499449.9999999963,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "baseline_score": 0,
+      "reference_anchor_score": 1,
+      "solver_measurement_status": "not_measured",
+      "measured_solver_runs": []
+    },
+    {
+      "name": "STAGE2_TEST_1",
+      "split": "grading",
+      "instance_path": "tests/instances/STAGE2_TEST_1.json",
+      "K": 1000,
+      "time_out_sec": 145,
+      "baseline_cost": 6925033.499999999,
+      "reference_cost": 835019.9999999994,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "baseline_score": 0,
+      "reference_anchor_score": 1,
+      "solver_measurement_status": "recorded",
+      "measured_solver_runs": [
+        {
+          "run": 1,
+          "date": "2026-11-26",
+          "runtime_sec": 140.93315137499303,
+          "feasible": true,
+          "total_cost": 2706046.199999999,
+          "score": 0.6927714199648327
+        },
+        {
+          "run": 2,
+          "date": "2026-11-26",
+          "runtime_sec": 140.90114333298698,
+          "feasible": true,
+          "total_cost": 2706046.199999999,
+          "score": 0.6927714199648327
+        }
+      ]
+    },
+    {
+      "name": "STAGE2_TEST_6",
+      "split": "grading",
+      "instance_path": "tests/instances/STAGE2_TEST_6.json",
+      "K": 750,
+      "time_out_sec": 145,
+      "baseline_cost": 5312965.1,
+      "reference_cost": 585000.0000000008,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "baseline_score": 0,
+      "reference_anchor_score": 1,
+      "solver_measurement_status": "recorded",
+      "measured_solver_runs": [
+        {
+          "run": 1,
+          "date": "2026-11-26",
+          "runtime_sec": 141.01881166599924,
+          "feasible": true,
+          "total_cost": 1971591.1999999997,
+          "score": 0.7067255847552684
+        },
+        {
+          "run": 2,
+          "date": "2026-11-26",
+          "runtime_sec": 141.01758474999224,
+          "feasible": true,
+          "total_cost": 1971591.1999999997,
+          "score": 0.7067255847552684
+        }
+      ]
+    },
+    {
+      "name": "STAGE3_HARD_1",
+      "split": "grading",
+      "instance_path": "tests/instances/STAGE3_HARD_1.json",
+      "K": 500,
+      "time_out_sec": 60,
+      "baseline_cost": 3507188.9,
+      "reference_cost": 364859.99999999773,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "baseline_score": 0,
+      "reference_anchor_score": 1,
+      "solver_measurement_status": "recorded",
+      "measured_solver_runs": [
+        {
+          "run": 1,
+          "date": "2026-11-26",
+          "runtime_sec": 56.642467083001975,
+          "feasible": true,
+          "total_cost": 1347574.3,
+          "score": 0.6872656137299944
+        },
+        {
+          "run": 2,
+          "date": "2026-11-26",
+          "runtime_sec": 56.648102625011234,
+          "feasible": true,
+          "total_cost": 1347574.3,
+          "score": 0.6872656137299944
+        }
+      ]
+    },
+    {
+      "name": "STAGE3_HARD_2",
+      "split": "grading",
+      "instance_path": "tests/instances/STAGE3_HARD_2.json",
+      "K": 300,
+      "time_out_sec": 60,
+      "baseline_cost": 2265336.7,
+      "reference_cost": 223199.99999999983,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "baseline_score": 0,
+      "reference_anchor_score": 1,
+      "solver_measurement_status": "recorded",
+      "measured_solver_runs": [
+        {
+          "run": 1,
+          "date": "2026-11-26",
+          "runtime_sec": 56.53783508299966,
+          "feasible": true,
+          "total_cost": 1065064.9999999998,
+          "score": 0.587752866886923
+        },
+        {
+          "run": 2,
+          "date": "2026-11-26",
+          "runtime_sec": 56.540219708011136,
+          "feasible": true,
+          "total_cost": 1065064.9999999998,
+          "score": 0.587752866886923
+        }
+      ]
+    },
+    {
+      "name": "STAGE3_TEST_1",
+      "split": "grading",
+      "instance_path": "tests/instances/STAGE3_TEST_1.json",
+      "K": 2000,
+      "time_out_sec": 240,
+      "baseline_cost": 13513408.300000006,
+      "reference_cost": 1717950.000000026,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "baseline_score": 0,
+      "reference_anchor_score": 1,
+      "solver_measurement_status": "recorded",
+      "measured_solver_runs": [
+        {
+          "run": 1,
+          "date": "2026-11-26",
+          "runtime_sec": 221.62716358299076,
+          "feasible": true,
+          "total_cost": 5687101.599999997,
+          "score": 0.6635017055674745
+        },
+        {
+          "run": 2,
+          "date": "2026-11-26",
+          "runtime_sec": 221.68886345799547,
+          "feasible": true,
+          "total_cost": 5680088.999999997,
+          "score": 0.6640962225265993
+        }
+      ]
+    },
+    {
+      "name": "STAGE3_TEST_2",
+      "split": "grading",
+      "instance_path": "tests/instances/STAGE3_TEST_2.json",
+      "K": 2000,
+      "time_out_sec": 385,
+      "baseline_cost": 14125062.299999999,
+      "reference_cost": 1743030.000000025,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "baseline_score": 0,
+      "reference_anchor_score": 1,
+      "solver_measurement_status": "recorded",
+      "measured_solver_runs": [
+        {
+          "run": 1,
+          "date": "2026-11-26",
+          "runtime_sec": 364.15783816699695,
+          "feasible": true,
+          "total_cost": 5724610.800000001,
+          "score": 0.678438829464208
+        },
+        {
+          "run": 2,
+          "date": "2026-11-26",
+          "runtime_sec": 364.31172854198667,
+          "feasible": true,
+          "total_cost": 5737800.400000004,
+          "score": 0.6773736085311304
+        }
+      ]
+    },
+    {
+      "name": "STAGE3_TEST_5",
+      "split": "grading",
+      "instance_path": "tests/instances/STAGE3_TEST_5.json",
+      "K": 1000,
+      "time_out_sec": 240,
+      "baseline_cost": 7392064.2,
+      "reference_cost": 939719.9999999993,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "baseline_score": 0,
+      "reference_anchor_score": 1,
+      "solver_measurement_status": "recorded",
+      "measured_solver_runs": [
+        {
+          "run": 1,
+          "date": "2026-11-26",
+          "runtime_sec": 231.75322374999814,
+          "feasible": true,
+          "total_cost": 2962198.3999999966,
+          "score": 0.686551377714785
+        },
+        {
+          "run": 2,
+          "date": "2026-11-26",
+          "runtime_sec": 231.59428266700706,
+          "feasible": true,
+          "total_cost": 2969443.399999997,
+          "score": 0.6854285299906973
+        }
+      ]
+    },
+    {
+      "name": "STAGE3_TEST_7",
+      "split": "grading",
+      "instance_path": "tests/instances/STAGE3_TEST_7.json",
+      "K": 750,
+      "time_out_sec": 50,
+      "baseline_cost": 5862886.399999999,
+      "reference_cost": 592349.9999999949,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "baseline_score": 0,
+      "reference_anchor_score": 1,
+      "solver_measurement_status": "recorded",
+      "measured_solver_runs": [
+        {
+          "run": 1,
+          "date": "2026-11-26",
+          "runtime_sec": 46.59513312499621,
+          "feasible": true,
+          "total_cost": 2440907.7,
+          "score": 0.6492657369750822
+        },
+        {
+          "run": 2,
+          "date": "2026-11-26",
+          "runtime_sec": 46.58190279100381,
+          "feasible": true,
+          "total_cost": 2440907.7,
+          "score": 0.6492657369750822
+        }
+      ]
+    }
+  ]
+}

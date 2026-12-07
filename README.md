@@ -16,6 +16,15 @@ repository. The complete ZIP is also available under
 If using that ZIP, its files are under `filesystem/`; use that directory as
 the task root.
 
+Per-instance costs and scores are included in the repository:
+
+- [`evidence/instance_scores.json`](evidence/instance_scores.json): baseline costs, LP lower bounds, score anchors, and available measured solver scores for all 12 instances.
+- [`tests/references.json`](tests/references.json): the eight grading instances' authoritative scoring anchors.
+- [`evidence/scores.json`](evidence/scores.json): the recorded benchmark runs and aggregate rewards.
+
+Public instances without a recorded solver run are explicitly marked
+`not_measured`; their baseline and LP reference costs are provided.
+
 From the complete task root, build the development and verifier images:
 
 ```bash
