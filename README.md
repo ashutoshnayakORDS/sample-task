@@ -4,10 +4,17 @@
 ## Download and run this sample
 
 This repository contains the task instructions, environment, verifier, scoring
-code and an author solution. Large instance JSON files are distributed in the
-complete ZIP under [Releases](https://github.com/ashutoshnayakORDS/sample-task/releases).
-Download the release asset to obtain a self-contained task pack. Its files are
-under `filesystem/`; use that directory as the task root.
+code, author solution, and all 12 instance JSON files:
+
+- Four public development instances: [`environment/workspace/instances/`](environment/workspace/instances/).
+- Eight grading instances: [`tests/instances/`](tests/instances/).
+
+A normal clone includes the complete dataset; no separate download is needed.
+GitHub may not preview the largest JSON files, but they are included in the
+repository. The complete ZIP is also available under
+[Releases](https://github.com/ashutoshnayakORDS/sample-task/releases).
+If using that ZIP, its files are under `filesystem/`; use that directory as
+the task root.
 
 From the complete task root, build the development and verifier images:
 
