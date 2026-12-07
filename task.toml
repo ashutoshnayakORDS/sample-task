@@ -1,0 +1,53 @@
+schema_version = "1.4"
+artifacts = ["/app/submission"]
+
+[task]
+name = "food-delivery-routing"
+version = "1.0.0"
+description = "Design an optimization algorithm aimed at minimizing the total delivery cost across all order and riders where multiple orders can be combined in a single trip"
+authors = [{ name = "Ashutosh Nayak", email = "ashutoshnayakkgp@gmail.com" }]
+keywords = ["vehicle routing", "vehicle assignment", "precedence constraints", "integer programming"]
+
+[metadata]
+author_name = "Ashutosh Nayak"
+author_email = "ashutoshnayakkgp@gmail.com"
+category = "Operations"
+subcategory = "Logistics"
+tags = ["vehicle-assignment", "vehicle-routing", "mixed-integer-optimization", "online-deliveries"]
+expert_time_estimate_hours = 4.0
+
+[metadata.scoring]
+floor = 0.0
+baseline = 0.0
+reference = 1.0
+ceiling = 1.0
+regrade_tolerance = 0.00019919396225509534
+oracle = 0.6688349479200659
+
+[verifier]
+timeout_sec = 1950.0
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+build_timeout_sec = 300.0
+cpus = 1
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 28800.0
+user = "codex"
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 300.0
+os = "linux"
+cpus = 1
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+mcp_servers = []
+

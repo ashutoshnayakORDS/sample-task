@@ -1,0 +1,15 @@
+# Instance datasets are distributed in the complete release ZIP.
+/environment/workspace/instances/*.json
+/tests/instances/*.json
+
+# Local caches, compiled artifacts, archives and operating-system files.
+.DS_Store
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.so
+*.o
+*.zip
+.venv/
+build/
+dist/

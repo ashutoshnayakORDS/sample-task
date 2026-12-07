@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "instances": [
+    {
+      "name": "STAGE3_TEST_1",
+      "K": 2000,
+      "time_out_sec": 240,
+      "baseline_cost": 13513408.300000006,
+      "reference_cost": 1717950.000000026,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "reference_time_sec": 0.0,
+      "reference_routes": null
+    },
+    {
+      "name": "STAGE3_TEST_2",
+      "K": 2000,
+      "time_out_sec": 385,
+      "baseline_cost": 14125062.299999999,
+      "reference_cost": 1743030.000000025,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "reference_time_sec": 0.0,
+      "reference_routes": null
+    },
+    {
+      "name": "STAGE3_HARD_1",
+      "K": 500,
+      "time_out_sec": 60,
+      "baseline_cost": 3507188.9,
+      "reference_cost": 364859.99999999773,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "reference_time_sec": 0.0,
+      "reference_routes": null
+    },
+    {
+      "name": "STAGE3_TEST_5",
+      "K": 1000,
+      "time_out_sec": 240,
+      "baseline_cost": 7392064.2,
+      "reference_cost": 939719.9999999993,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "reference_time_sec": 0.0,
+      "reference_routes": null
+    },
+    {
+      "name": "STAGE3_TEST_7",
+      "K": 750,
+      "time_out_sec": 50,
+      "baseline_cost": 5862886.399999999,
+      "reference_cost": 592349.9999999949,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "reference_time_sec": 0.0,
+      "reference_routes": null
+    },
+    {
+      "name": "STAGE2_TEST_1",
+      "K": 1000,
+      "time_out_sec": 145,
+      "baseline_cost": 6925033.499999999,
+      "reference_cost": 835019.9999999994,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "reference_time_sec": 0.0,
+      "reference_routes": null
+    },
+    {
+      "name": "STAGE3_HARD_2",
+      "K": 300,
+      "time_out_sec": 60,
+      "baseline_cost": 2265336.7,
+      "reference_cost": 223199.99999999983,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "reference_time_sec": 0.0,
+      "reference_routes": null
+    },
+    {
+      "name": "STAGE2_TEST_6",
+      "K": 750,
+      "time_out_sec": 145,
+      "baseline_cost": 5312965.1,
+      "reference_cost": 585000.0000000008,
+      "baseline_method": "cheapest feasible singleton rider per order",
+      "reference_method": "relaxed fleet-assignment LP lower bound",
+      "reference_time_sec": 0.0,
+      "reference_routes": null
+    }
+  ]
+}

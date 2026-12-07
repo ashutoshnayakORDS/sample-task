@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "verifier_integrity_validation": {
+    "date": "2026-11-27",
+    "environment": "Linux verifier image; network disabled; 4-GiB container; 1 CPU",
+    "regression_file": "tests/test_verifier_regressions.py",
+    "integration_probe": "Seven feasible singleton outputs plus one unserializable output; all eight results persisted and reward.txt emitted.",
+    "coverage": ["serialization failures", "SystemExit", "KeyboardInterrupt", "MemoryError", "SIGKILL", "missing or malformed worker output", "malformed routes", "slow imports excluded from solve budget", "solve deadline", "hidden-file read denial as nobody", "fixture/reference inventory"],
+    "calibration_note": "Existing oracle and tolerance below are the previous optimization measurements; the integrity probes do not constitute a new oracle calibration."
+  },
+  "runs": [
+    {
+      "kind": "baseline",
+      "reward": 0.0,
+      "date": "2026-11-23",
+      "who": "Ashutosh Nayak",
+      "approach": "deterministic cheapest-feasible singleton routes",
+      "budget": "per-instance time_out_sec",
+      "note": "Local calibration: cheapest-feasible-singleton baseline is the zero anchor."
+    },
+    {
+      "kind": "reference",
+      "reward": 1.0,
+      "date": "2026-11-23",
+      "who": "Ashutosh Nayak",
+      "approach": "relaxed fleet-assignment LP lower bounds",
+      "budget": "per-instance time_out_sec",
+      "note": "Reference-cost fields store LP lower-bound calibration anchors for all public and private instances."
+    },
+    {
+      "kind": "oracle",
+      "reward": 0.6688349479200659,
+      "date": "2026-11-26",
+      "who": "Ashutosh Nayak",
+      "approach": "packaged reference calibration anchor",
+      "budget": "per-instance time_out_sec",
+      "note": "Measured across six retained official OGC 2024 instances and two reproducible deadline-tightened derivatives under 80%-rounded runtime budgets."
+    },
+    {
+      "kind": "nop",
+      "reward": 0.0,
+      "date": "2026-11-23",
+      "who": "Ashutosh Nayak",
+      "approach": "empty submission floor probe",
+      "budget": "per-instance time_out_sec",
+      "note": "Empty or invalid submission is assigned the floor."
+    },
+    {
+      "kind": "regrade",
+      "date": "2026-11-26",
+      "who": "Ashutosh Nayak",
+      "approach": "same packaged solver evaluated across the complete private suite",
+      "budget": "per-instance time_out_sec",
+      "submission": "packaged solution/solve.py",
+      "verifier": "tests/execute_solver.py + tests/problem.py (same native backend and scoring references)",
+      "scope": "eight private instances: STAGE3_TEST_1, STAGE3_TEST_2, STAGE3_TEST_5, STAGE3_TEST_7, STAGE3_HARD_1, STAGE3_HARD_2, STAGE2_TEST_1, and STAGE2_TEST_6",
+      "runtime_sec": [1259.265623831976, 1259.2838278739946],
+      "rewards": [0.669034141882321, 0.6688349479200659],
+      "measured_score_spread": 0.00019919396225509534,
+      "run_1_instance_results": {
+        "STAGE2_TEST_1": {"runtime_sec": 140.93315137499303, "feasible": true, "total_cost": 2706046.199999999, "score": 0.6927714199648327},
+        "STAGE2_TEST_6": {"runtime_sec": 141.01881166599924, "feasible": true, "total_cost": 1971591.1999999997, "score": 0.7067255847552684},
+        "STAGE3_HARD_1": {"runtime_sec": 56.642467083001975, "feasible": true, "total_cost": 1347574.3, "score": 0.6872656137299944},
+        "STAGE3_HARD_2": {"runtime_sec": 56.53783508299966, "feasible": true, "total_cost": 1065064.9999999998, "score": 0.587752866886923},
+        "STAGE3_TEST_1": {"runtime_sec": 221.62716358299076, "feasible": true, "total_cost": 5687101.599999997, "score": 0.6635017055674745},
+        "STAGE3_TEST_2": {"runtime_sec": 364.15783816699695, "feasible": true, "total_cost": 5724610.800000001, "score": 0.678438829464208},
+        "STAGE3_TEST_5": {"runtime_sec": 231.75322374999814, "feasible": true, "total_cost": 2962198.3999999966, "score": 0.686551377714785},
+        "STAGE3_TEST_7": {"runtime_sec": 46.59513312499621, "feasible": true, "total_cost": 2440907.7, "score": 0.6492657369750822}
+      },
+      "run_2_instance_results": {
+        "STAGE2_TEST_1": {"runtime_sec": 140.90114333298698, "feasible": true, "total_cost": 2706046.199999999, "score": 0.6927714199648327},
+        "STAGE2_TEST_6": {"runtime_sec": 141.01758474999224, "feasible": true, "total_cost": 1971591.1999999997, "score": 0.7067255847552684},
+        "STAGE3_HARD_1": {"runtime_sec": 56.648102625011234, "feasible": true, "total_cost": 1347574.3, "score": 0.6872656137299944},
+        "STAGE3_HARD_2": {"runtime_sec": 56.540219708011136, "feasible": true, "total_cost": 1065064.9999999998, "score": 0.587752866886923},
+        "STAGE3_TEST_1": {"runtime_sec": 221.68886345799547, "feasible": true, "total_cost": 5680088.999999997, "score": 0.6640962225265993},
+        "STAGE3_TEST_2": {"runtime_sec": 364.31172854198667, "feasible": true, "total_cost": 5737800.400000004, "score": 0.6773736085311304},
+        "STAGE3_TEST_5": {"runtime_sec": 231.59428266700706, "feasible": true, "total_cost": 2969443.399999997, "score": 0.6854285299906973},
+        "STAGE3_TEST_7": {"runtime_sec": 46.58190279100381, "feasible": true, "total_cost": 2440907.7, "score": 0.6492657369750822}
+      },
+      "note": "Two complete native measurements of the final eight-instance suite. Runtime limits are 80% of the prior values rounded up to a multiple of five; generated cases retain singleton-CAR feasibility and exact LP lower bounds."
+    }
+  ]
+}
