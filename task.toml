@@ -39,7 +39,7 @@ gpus = 0
 [agent]
 network_mode = "no-network"
 timeout_sec = 28800.0
-user = "codex"
+user = "runner"
 
 [environment]
 network_mode = "no-network"
